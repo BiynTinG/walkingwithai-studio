@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "WalkingwithAI Studio",
+    "description": "Lets AI operate a local WalkingwithAI Studio: text-to-video, image-to-video, reference-based video, and talking avatars. Upload local assets, submit one or more jobs, check or cancel jobs, and download generated videos. Describe the desired video in chat to start. Only the configured Studio is contacted (default http://127.0.0.1:7860); selected local files are sent there when uploaded. Generation is asynchronous by default. Disabling the plugin removes these tools."
+  }
+}

@@ -1,1 +1,5 @@
-# bootstrap
+node_modules/
+walkingwithai-outputs/
+*.log
+.DS_Store
+Thumbs.db
